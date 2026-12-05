@@ -23,8 +23,8 @@ QUAVERのリレーブログに参加するにあたって、普段音ゲーム�
 
 ポップンミュージックの**サイレント(EX)** のように、終盤に強い難所がある譜面も思い浮かびます。曲の終わりにゲージを判定する方式では、最後の数小節が大きく響きます。なお、ポップンの**HARDオプション**はBAD時のゲージ減少量を増やす設定で、IIDXのHARDゲージとは仕組みが異なります。
 
-![Go_beyond](/assets/261205_quaver_01.png) ![Go_beyond](/assets/261205_quaver_02.png) 
-![Go_over](/assets/261205_quaver_03.png)
+![Go_beyond](/assets/261205_quaver_02.png) ![Go_beyond](/assets/261205_quaver_03.png) 
+![Go_over](/assets/261205_quaver_01.jpg)
 
 上の画像は順に、**Go Beyond!!**の中盤発狂、その後の比較的落ち着いた地帯、**GO OVER WITH GLARE -ROOTAGE 26-**の終盤の難所です。
 
