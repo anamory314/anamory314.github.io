@@ -1,4 +1,5 @@
 ---
+layout: post
 title: "Old School Musical (OSM)"
 categories: ["GAMES"]
 tags: ["old school musical", "steam"]
