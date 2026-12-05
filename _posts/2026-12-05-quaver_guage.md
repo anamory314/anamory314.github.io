@@ -1,8 +1,9 @@
 ---
+layout: post
 title: "QUAVERのブログリレー"
 description: ""
-categories: [Rhythm_game]
-tags: []
+categories: ["RHYTHM GAMES"]
+tags: ["rhythm games", "gauge"]
 --- 
 
 こんにちは。アナモリです。
