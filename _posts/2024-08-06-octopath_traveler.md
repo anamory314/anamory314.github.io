@@ -3,7 +3,6 @@ layout: post
 title: "Octopath Traveler"
 categories: ["GAMES"]
 tags: ["nintendo", "octopath Traveler", "steam"]
-image: /assets/images/tistory/3-01.webp
 ---
 
 ![옥토패스 트래블러 (Octopath Traveler) 이미지 1]({{ '/assets/images/tistory/3-01.webp' | relative_url }})
