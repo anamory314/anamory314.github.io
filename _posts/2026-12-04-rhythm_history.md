@@ -1,8 +1,8 @@
 ---
 title: "리듬 경력 | Rhythm Game History"
 description: ""
-categories: [Rhythm_game]
-tags: []
+categories: ["RHYTHM GAMES"]
+tags: ["rhythm games"]
 ---
 
 자세한 것은 자기소개를 봐주시면 감사하겠습니다.
@@ -14,14 +14,12 @@ tags: []
 16.XX.XX COPULA - Started IIDX DP <br>
 17.XX.XX SINOBUZ - Ninja is dead DPA HARD CLEAR <br>
 17.XX.XX SINOBUZ - LV.11 ALL HARD CLEAR <br>
-17.11.11 SINOBUZ - 10段　合格 <br>
-17.12.12 SINOBUZ - 中伝　合格 <br>
-20.07.25 HEROIC VERSE - 皆伝　合格 (8.5) <br>
+17.11.11 SINOBUZ - 10段 合格 <br>
+17.12.12 SINOBUZ - 中伝 合格 <br>
+20.07.25 HEROIC VERSE - 皆伝 合格 (8.5) <br>
 23.06.01 RESIDENT - 9.5 <br>
 25.10.25 SPARKLE SHOWER - 10.0 <br>
-25.11.01 SPARKLE SHOWER - 10.5 <br>
 26.11.20 SPARKLE SHOWER - 11.0 <br>
-26.02.12 SPARKLE SHOWER - 11.5 <br>
 26.03.12 SPARKLE SHOWER - 極皆伝　合格 (11.6) <br>
 26.03.20 SPARKLE SHOWER - Mare Nectaris DPA HARD CLEAR <br>
 26.06.13 SPARKLE SHOWER - Arena A1 <br>
@@ -32,9 +30,9 @@ tags: []
 
 14.XX.XX SPADA - Started IIDX SP <br>
 14.XX.XX SPADA - ELPIS SPA HARD CLEAR (1st LV.12) <br>
-14.XX.XX SPADA - 10段　合格 <br>
+14.XX.XX SPADA - 10段 合格 <br>
 14.XX.XX SPADA - DIAVOLO SPA HARD CLEAR (1st S+) <br>
-15.XX.XX PENDUAL - 皆伝合格 <br>
+15.XX.XX PENDUAL - 皆伝 合格 <br>
 23.06.19 RESIDENT - LV.12 S ALL HARD CLEAR <br>
 25.09.12 PINKY CRUSY - 冥 SPA HARD CLEAR <br>
 25.10.17 SPARKLE SHOWER - Samurai Scramble SPL HARD CLEAR <br>
@@ -72,8 +70,6 @@ tags: []
 
 ## Gitadora GuitarFreaks
 
-26.XX.XX GALAXY WAVE DELTA - Played GF <br>
-
 ## Gitadora DrumMania (SIDE)
 
 16.XX.XX TRI BOOST - Started DM <br>
@@ -93,15 +89,15 @@ tags: []
 13.XX.XX COLETTE - Started Reflec <br>
 14.XX.XX COLETTE - Grade BLACK <br>
 14.XX.XX GROOVIN - CLAMARE HARD AAA <br>
-14.XX.XX GROOVIN - 名誉師範　合格 <br>
-15.XX.XX GROOVIN UPPER - 最高師範　合格 <br>
-16.XX.XX CLASS 極　合格 <br>
+14.XX.XX GROOVIN - 名誉師範 合格 <br>
+15.XX.XX GROOVIN UPPER - 最高師範 合格 <br>
+16.XX.XX The REFLESIA OF ETERNITY - CLASS 極 合格 <br>
 
 ## Sound Voltex
 
 13.XX.XX Infinite Infection - Started SDVX <br>
-13.XX.XX Infinite Infection - 剛力羅　合格 <br>
-14.XX.XX Infinite Infection - 暴龍天　合格 (後光) <br>
+13.XX.XX Infinite Infection - 剛力羅 合格 <br>
+14.XX.XX Infinite Infection - 暴龍天 合格 (後光) <br>
 15.07.15 GRAVITY WARS - Everlasting Message GRV AAA <br>
 26.04.04 NABLA - MAYHEM MXM S (First LV.20) <br>
 26.05.25 NABLA - Imperial I <br>
@@ -109,7 +105,6 @@ tags: []
 
 ## Nostalgia
 
-17.XX.XX Nostalgia - Played Nos <br>
 
 ....TBU....
 
