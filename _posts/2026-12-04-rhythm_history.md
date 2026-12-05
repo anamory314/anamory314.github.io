@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "리듬 경력 | Rhythm Game History"
-description: ""
+title: "Rhythm Game History"
 categories: ["RHYTHM GAMES"]
 tags: ["rhythm games"]
+pin: true
 ---
 
 자세한 것은 자기소개를 봐주시면 감사하겠습니다.
