@@ -1,4 +1,5 @@
 ---
+layout: post
 title: "리듬 경력 | Rhythm Game History"
 description: ""
 categories: ["RHYTHM GAMES"]
