@@ -3,7 +3,6 @@ layout: post
 title: "Old School Musical (OSM)"
 categories: ["GAMES"]
 tags: ["old school musical", "steam"]
-image: /assets/images/tistory/2-01.webp
 ---
 
 ![Old School Musical (OSM) 이미지 1]({{ '/assets/images/tistory/2-01.webp' | relative_url }})
