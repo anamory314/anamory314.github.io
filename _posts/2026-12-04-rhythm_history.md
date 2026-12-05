@@ -111,13 +111,24 @@ tags: []
 
 17.XX.XX Nostalgia - Played Nos <br>
 
+# SEGA / TAITO
+
+## Maimai
+
+## Chunithm
+
+## Ongeki
+
+## Taiko no Tatsujin
+
+
 # PC
 
-## o2jam
+## O2JAM
+## EZ2ON
 
 
-
-# 했던거 섭종 , 및 기록용
+# etc.
 
 09.XX.XX Pop'n music mobile(KR)
 14.XX.XX Pop'n music Rhythmin
